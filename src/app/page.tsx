@@ -5,13 +5,13 @@ export default function Home() {
     <div className="flex flex-col gap-5 justify-center items-center h-screen bg-amber-50">
       <Link href="/register">
         <button className="bg-black text-white p-3 rounded cursor-pointer">
-          REGISTER
+          register
         </button>
       </Link>
 
       <Link href="/login">
         <button className="bg-black text-white p-3 rounded cursor-pointer">
-          LOGIN
+          login
         </button>
       </Link>
     </div>
